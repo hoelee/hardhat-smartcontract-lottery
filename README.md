@@ -1,5 +1,11 @@
 # Hoelee Smart Contract - Automate Lottery
 
+## 📚 A Learning Project
+
+> **Note from Hoelee 👋** — This is part of my journey exploring **Web 3.0 / blockchain development**.
+> I'm a hands-on self-taught developer learning Solidity and smart-contract engineering by *building real, working projects* — not just following tutorials. This lottery contract is one of my practice builds: it walks through the full modern Web3 stack end-to-end, from writing the contract, to testing it (Hardhat *and* Foundry), to deploying and verifying on a public testnet with Chainlink automation.
+> Consider it my **learning project note** — documenting what I'm studying, how I build, and the standards I hold myself to. It grows as I learn. 🚀
+
 ## Grand Porject Overview
 This Project Smart Contract Created With
 1. ```Solidity``` Contract + ```Hardhat``` + ```node.js``` for Test
@@ -87,9 +93,15 @@ https://rekt.news/leaderboard/
         * checkUpkeep true will call internal contract performUpkeep(bytes calldata performData)
 
 ## 3. Looking Web 3.0 Developer For Your Project?
-**Mr Hoelee** is Welcome Web 3.0 Remote Job, Contact Me Immediately Via WhatsApp <a href="https://wa.me/60175885290">+60175885290</a>
 
-Or You can email <a href="mailto:me@hoelee.com">me@hoelee.com</a> now. Thanks.
+> 👨💻 **About Hoelee** — I'm actively exploring Web 3.0 and blockchain development while continuing my work in web development and self-hosting. I'm a dedicated, self-motivated learner who picks projects apart, understands how they work, and ships real code — not just concepts.
+
+**Mr Hoelee** is welcoming a 💼 **Web 3.0 / blockchain Remote Job**  — especially entry/junior roles, internships, or a learning-oriented opportunity where I can grow and contribute. Let's talk! Contact me immediately via WhatsApp
+<a href="https://wa.me/60175885290">+601****5290</a>
+
+Or you can email <a href="mailto:me@hoelee.com">me@hoelee.com</a> now. Thanks.
+
+> Check out my portfolio at [hoelee.com](https://hoelee.com) to see more of what I build.
 
 
 ## 4. Like this project?
